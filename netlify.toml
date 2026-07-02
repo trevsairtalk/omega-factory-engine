@@ -1,13 +1,7 @@
 [build]
-command = "npm run build"
-functions = "functions"
-publish = "frontend/build"
+  base = "frontend"
+  command = "npm run build"
+  publish = "build"
 
 [dev]
-command = "npm run dev"
-port = 8888
-
-[[redirects]]
-from = "/api/*"
-to = "/.netlify/functions/:splat"
-status = 200
+  command = "npm run start"
